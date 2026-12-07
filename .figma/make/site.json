@@ -1,0 +1,10 @@
+{
+  "description": "A simple appointment booking and status-tracking app for patients at a Philippine government rehabilitation center, with staff tools to manage appointments.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
